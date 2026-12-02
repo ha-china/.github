@@ -74,7 +74,7 @@ This repo is intended for use only in mainland China. If you are outside the mai
 
 ### [ai_hub](https://github.com/ha-china/ai_hub)
 
-⭐ 44 · 📅 2026-11-27
+⭐ 43 · 📅 2026-11-27
 
 This home assistant integration is a completely free AI service, an integration built from...
 
@@ -183,7 +183,7 @@ Home Assistant integration for Skins Pro card - download and manage skin themes
 
 ### [ha_claw](https://github.com/ha-china/ha_claw)
 
-⭐ 101 · 📅 2026-06-22
+⭐ 100 · 📅 2026-06-22
 
 As an aggregated AI feature of Home Assistant, it is designed to integrate and control thi...
 
