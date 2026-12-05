@@ -72,20 +72,40 @@ This repo is intended for use only in mainland China. If you are outside the mai
 <tr>
 <td width="50%" valign="top">
 
-### [ai_hub](https://github.com/ha-china/ai_hub)
+### [ha_quarkcloud](https://github.com/ha-china/ha_quarkcloud)
 
-⭐ 43 · 📅 2026-11-27
+⭐ 9 · 📅 2026-12-05
 
-This home assistant integration is a completely free AI service, an integration built from...
+夸克网盘（Quark Cloud Drive）的 Home Assistant 自定义集成，提供云端备份代理和网盘信息传感器
 
 </td>
 <td width="50%" valign="top">
 
 ### [virtual_devices](https://github.com/ha-china/virtual_devices)
 
-⭐ 25 · 📅 2026-11-23
+⭐ 25 · 📅 2026-12-05
 
 This is a custom integration compliant with Home Assistant 2025.8.0+ standards, allowing y...
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [cn_im_hub](https://github.com/ha-china/cn_im_hub)
+
+⭐ 46 · 📅 2026-12-05
+
+Instant Message platform，即时通信合集
+
+</td>
+<td width="50%" valign="top">
+
+### [ai_hub](https://github.com/ha-china/ai_hub)
+
+⭐ 43 · 📅 2026-12-05
+
+This home assistant integration is a completely free AI service, an integration built from...
 
 </td>
 </tr>
@@ -101,17 +121,6 @@ HEIMAN device cards for Home Assistant
 </td>
 <td width="50%" valign="top">
 
-### [cn_im_hub](https://github.com/ha-china/cn_im_hub)
-
-⭐ 46 · 📅 2026-11-11
-
-Instant Message platform，即时通信合集
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
 
 ⭐ 141 · 📅 2026-11-05
@@ -119,6 +128,8 @@ Instant Message platform，即时通信合集
 Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [ha-windows](https://github.com/ha-china/ha-windows)
@@ -128,8 +139,6 @@ Modern VS Code-like file editor for Home Assistant. Edit YAML configs with synta
 home assistant windows client, zero configuration
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [heiman_home](https://github.com/ha-china/heiman_home)
@@ -137,15 +146,6 @@ home assistant windows client, zero configuration
 ⭐ 3 · 📅 2026-10-27
 
 Heiman cloud integration
-
-</td>
-<td width="50%" valign="top">
-
-### [ha_quarkcloud](https://github.com/ha-china/ha_quarkcloud)
-
-⭐ 9 · 📅 2026-10-17
-
-夸克网盘（Quark Cloud Drive）的 Home Assistant 自定义集成，提供云端备份代理和网盘信息传感器
 
 </td>
 </tr>
