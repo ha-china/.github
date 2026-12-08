@@ -134,7 +134,7 @@ HEIMAN device cards for Home Assistant
 
 ### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
 
-⭐ 141 · 📅 2026-11-05
+⭐ 142 · 📅 2026-11-05
 
 Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
