@@ -114,7 +114,7 @@ Instant Message platform，即时通信合集
 
 ### [ai_hub](https://github.com/ha-china/ai_hub)
 
-⭐ 44 · 📅 2026-12-05
+⭐ 45 · 📅 2026-12-05
 
 This home assistant integration is a completely free AI service, an integration built from...
 
@@ -194,7 +194,7 @@ Home Assistant integration for Skins Pro card - download and manage skin themes
 
 ### [ha_claw](https://github.com/ha-china/ha_claw)
 
-⭐ 100 · 📅 2026-06-22
+⭐ 99 · 📅 2026-06-22
 
 As an aggregated AI feature of Home Assistant, it is designed to integrate and control thi...
 
@@ -223,7 +223,7 @@ A Home Assistant integration designed for Genele Smart IP Devices
 
 ### [Reachy_Mini_For_Home_Assistant](https://github.com/ha-china/Reachy_Mini_For_Home_Assistant)
 
-⭐ 6 · 📅 2026-04-12
+⭐ 7 · 📅 2026-04-12
 
 
 
@@ -243,7 +243,7 @@ A custom Lovelace card that provides real-time 3D visualization of the Reachy Mi
 
 ### [hass-panel](https://github.com/ha-china/hass-panel)
 
-⭐ 974 · 📅 2025-10-16
+⭐ 973 · 📅 2025-10-16
 
 史上最简单的 Home Assistant 控制面板，基于 React 开发 \| 一键部署到 HAOS \| 有手就能用 \| 无需编程经验 \| 开箱即用
 
