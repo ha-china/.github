@@ -54,7 +54,7 @@ Welcome to the HA-China volunteer organization!
 
 ### [HAOS-CN](https://github.com/ha-china/HAOS-CN)
 
-⭐ 277 · 📅 2026-11-12
+⭐ 278 · 📅 2026-11-12
 
 Home Assistant OS Turbo is specifically optimized for the China region. All modifications ...
 
