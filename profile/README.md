@@ -83,7 +83,7 @@ Modern VS Code-like file editor for Home Assistant. Edit YAML configs with synta
 
 ### [cn_im_hub](https://github.com/ha-china/cn_im_hub)
 
-⭐ 48 · 📅 2026-12-16
+⭐ 49 · 📅 2026-12-16
 
 Instant Message platform，即时通信合集
 
@@ -123,7 +123,7 @@ This is a custom integration compliant with Home Assistant 2025.8.0+ standards, 
 
 ### [ai_hub](https://github.com/ha-china/ai_hub)
 
-⭐ 45 · 📅 2026-12-05
+⭐ 46 · 📅 2026-12-05
 
 This home assistant integration is a completely free AI service, an integration built from...
 
