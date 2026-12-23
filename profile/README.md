@@ -54,7 +54,7 @@ Welcome to the HA-China volunteer organization!
 
 ### [HAOS-CN](https://github.com/ha-china/HAOS-CN)
 
-⭐ 279 · 📅 2026-11-12
+⭐ 279 · 📅 2026-12-23
 
 Home Assistant OS Turbo is specifically optimized for the China region. All modifications ...
 
@@ -163,7 +163,7 @@ Heiman cloud integration
 
 ### [Skins-Pro](https://github.com/ha-china/Skins-Pro)
 
-⭐ 79 · 📅 2026-09-13
+⭐ 80 · 📅 2026-09-13
 
 Home Assistant Skin Pro  最简单的仪表盘，一键安装，一键使用，还有皮肤商店
 
@@ -183,7 +183,7 @@ Home Assistant Skin Pro  最简单的仪表盘，一键安装，一键使用，�
 
 ### [skins-pro-hass](https://github.com/ha-china/skins-pro-hass)
 
-⭐ 1 · 📅 2026-07-17
+⭐ 2 · 📅 2026-07-17
 
 Home Assistant integration for Skins Pro card - download and manage skin themes
 
