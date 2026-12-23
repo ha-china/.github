@@ -103,7 +103,7 @@ Instant Message platform，即时通信合集
 
 ### [ha_quarkcloud](https://github.com/ha-china/ha_quarkcloud)
 
-⭐ 9 · 📅 2026-12-05
+⭐ 10 · 📅 2026-12-05
 
 夸克网盘（Quark Cloud Drive）的 Home Assistant 自定义集成，提供云端备份代理和网盘信息传感器
 
