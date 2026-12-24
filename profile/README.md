@@ -72,6 +72,15 @@ This repo is intended for use only in mainland China. If you are outside the mai
 <tr>
 <td width="50%" valign="top">
 
+### [ha-windows](https://github.com/ha-china/ha-windows)
+
+⭐ 61 · 📅 2026-12-24
+
+home assistant windows client, zero configuration
+
+</td>
+<td width="50%" valign="top">
+
 ### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
 
 ⭐ 142 · 📅 2026-12-18
@@ -79,6 +88,8 @@ This repo is intended for use only in mainland China. If you are outside the mai
 Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [cn_im_hub](https://github.com/ha-china/cn_im_hub)
@@ -88,8 +99,6 @@ Modern VS Code-like file editor for Home Assistant. Edit YAML configs with synta
 Instant Message platform，即时通信合集
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [esphome_external_componnets](https://github.com/ha-china/esphome_external_componnets)
@@ -99,6 +108,8 @@ Instant Message platform，即时通信合集
 咕御用esphome组件
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [ha_quarkcloud](https://github.com/ha-china/ha_quarkcloud)
@@ -108,8 +119,6 @@ Instant Message platform，即时通信合集
 夸克网盘（Quark Cloud Drive）的 Home Assistant 自定义集成，提供云端备份代理和网盘信息传感器
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [virtual_devices](https://github.com/ha-china/virtual_devices)
@@ -119,6 +128,8 @@ Instant Message platform，即时通信合集
 This is a custom integration compliant with Home Assistant 2025.8.0+ standards, allowing y...
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [ai_hub](https://github.com/ha-china/ai_hub)
@@ -128,8 +139,6 @@ This is a custom integration compliant with Home Assistant 2025.8.0+ standards, 
 This home assistant integration is a completely free AI service, an integration built from...
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [heiman_dashboard](https://github.com/ha-china/heiman_dashboard)
@@ -137,15 +146,6 @@ This home assistant integration is a completely free AI service, an integration 
 ⭐ 0 · 📅 2026-11-19
 
 HEIMAN device cards for Home Assistant
-
-</td>
-<td width="50%" valign="top">
-
-### [ha-windows](https://github.com/ha-china/ha-windows)
-
-⭐ 61 · 📅 2026-10-27
-
-home assistant windows client, zero configuration
 
 </td>
 </tr>
