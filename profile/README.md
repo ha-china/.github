@@ -72,6 +72,15 @@ This repo is intended for use only in mainland China. If you are outside the mai
 <tr>
 <td width="50%" valign="top">
 
+### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
+
+⭐ 144 · 📅 2026-12-30
+
+Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
+
+</td>
+<td width="50%" valign="top">
+
 ### [heiman_home](https://github.com/ha-china/heiman_home)
 
 ⭐ 3 · 📅 2026-12-25
@@ -79,6 +88,8 @@ This repo is intended for use only in mainland China. If you are outside the mai
 Heiman cloud integration
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [ha-windows](https://github.com/ha-china/ha-windows)
@@ -86,17 +97,6 @@ Heiman cloud integration
 ⭐ 61 · 📅 2026-12-24
 
 home assistant windows client, zero configuration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
-
-⭐ 144 · 📅 2026-12-18
-
-Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
 </td>
 <td width="50%" valign="top">
