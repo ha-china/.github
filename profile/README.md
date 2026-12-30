@@ -94,7 +94,7 @@ home assistant windows client, zero configuration
 
 ### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
 
-⭐ 143 · 📅 2026-12-18
+⭐ 144 · 📅 2026-12-18
 
 Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
@@ -243,7 +243,7 @@ A custom Lovelace card that provides real-time 3D visualization of the Reachy Mi
 
 ### [hass-panel](https://github.com/ha-china/hass-panel)
 
-⭐ 973 · 📅 2025-10-16
+⭐ 972 · 📅 2025-10-16
 
 史上最简单的 Home Assistant 控制面板，基于 React 开发 \| 一键部署到 HAOS \| 有手就能用 \| 无需编程经验 \| 开箱即用
 
