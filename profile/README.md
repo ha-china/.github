@@ -54,7 +54,7 @@ Welcome to the HA-China volunteer organization!
 
 ### [HAOS-CN](https://github.com/ha-china/HAOS-CN)
 
-⭐ 279 · 📅 2026-12-23
+⭐ 280 · 📅 2026-12-31
 
 Home Assistant OS Turbo is specifically optimized for the China region. All modifications ...
 
@@ -74,7 +74,7 @@ This repo is intended for use only in mainland China. If you are outside the mai
 
 ### [blueprint-studio](https://github.com/ha-china/blueprint-studio)
 
-⭐ 144 · 📅 2026-12-30
+⭐ 144 · 📅 2026-12-31
 
 Modern VS Code-like file editor for Home Assistant. Edit YAML configs with syntax highligh...
 
@@ -243,7 +243,7 @@ A custom Lovelace card that provides real-time 3D visualization of the Reachy Mi
 
 ### [hass-panel](https://github.com/ha-china/hass-panel)
 
-⭐ 972 · 📅 2025-10-16
+⭐ 971 · 📅 2025-10-16
 
 史上最简单的 Home Assistant 控制面板，基于 React 开发 \| 一键部署到 HAOS \| 有手就能用 \| 无需编程经验 \| 开箱即用
 
