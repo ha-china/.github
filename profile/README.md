@@ -54,7 +54,7 @@ Welcome to the HA-China volunteer organization!
 
 ### [HAOS-CN](https://github.com/ha-china/HAOS-CN)
 
-⭐ 282 · 📅 2026-12-31
+⭐ 283 · 📅 2026-12-31
 
 Home Assistant OS Turbo is specifically optimized for the China region. All modifications ...
 
@@ -103,7 +103,7 @@ home assistant windows client, zero configuration
 
 ### [cn_im_hub](https://github.com/ha-china/cn_im_hub)
 
-⭐ 49 · 📅 2026-12-16
+⭐ 50 · 📅 2026-12-16
 
 Instant Message platform，即时通信合集
 
@@ -194,7 +194,7 @@ Home Assistant integration for Skins Pro card - download and manage skin themes
 
 ### [ha_claw](https://github.com/ha-china/ha_claw)
 
-⭐ 98 · 📅 2026-06-22
+⭐ 99 · 📅 2026-06-22
 
 As an aggregated AI feature of Home Assistant, it is designed to integrate and control thi...
 
